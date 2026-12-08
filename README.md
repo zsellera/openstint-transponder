@@ -51,3 +51,15 @@ kikit panelize \
 ```
 kikit fab jlcpcb --assembly --schematic ./openstint-transponder.kicad_sch ./panel/panel-8.kicad_pcb panel/
 ```
+
+## License
+
+The OpenStint transponder hardware, firmware and documentation are dedicated to the public domain under **CC0 1.0 Universal**.
+
+You are free to use, modify, manufacture and sell products based on this project, including for commercial purposes.
+
+Attribution to OpenStint and a link to this repository are appreciated but not required.
+
+Contributions and improvements are always welcome.
+
+The separately maintained OpenStint SDR receiver software is licensed under the GPL.
