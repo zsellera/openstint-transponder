@@ -3465,6 +3465,17 @@
 		)
 		(uuid "295d7be0-dd85-467f-a80a-652d6bab6ae8")
 	)
+	(text "Alternatives (double-check orientation while ordering):\nNexperia, PMGD280UN (NRND), C135817\nTECH PUBLIC, PMGD280UN-TP, C50314325\nPanjit, PJT7800, C360765"
+		(exclude_from_sim no)
+		(at 166.116 134.366 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5f22dd21-ad67-4f40-96d1-932bb1ced873")
+	)
 	(text "alternatives:\nMAX1725, MAX1726\nMIC5205, MIC5225, MIC5233\nSPX3819, SPX5205"
 		(exclude_from_sim no)
 		(at 248.412 24.13 0)
@@ -8372,7 +8383,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
