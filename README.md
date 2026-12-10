@@ -26,13 +26,9 @@ Blue: RC4Hybrid, yellow: OpenStint v2 (antenna is the same distance from the det
 **Radio performance**
 <img width="822" height="520" alt="SpikeImage0022" src="https://github.com/user-attachments/assets/31bba724-bf53-424b-8edb-b626d439838a" />
 
-## Old version
-
-There is a previous version, with lower output level, more stressed components, pickier power requirements, using an STM32 MCU. It's on [v1](https://github.com/zsellera/openstint-transponder/tree/v1) branch. Production files from [2025 December](https://github.com/zsellera/openstint-transponder/releases/tag/release-2025-12-10).
-
 ## Manufacting
 
-See [relases](https://github.com/zsellera/openstint-transponder/releases/tag/nightly-master) for gerber, pos and BOM files. These are directly uploadable to [JLCPCB](https://jlcpcb.com/).
+See [relases](https://github.com/zsellera/openstint-transponder/releases/latest) for gerber, pos and BOM files. These are directly uploadable to [JLCPCB](https://jlcpcb.com/).
 
 [Order placement guide](https://www.rctech.net/forum/showpost.php?p=16260447&postcount=66)
 

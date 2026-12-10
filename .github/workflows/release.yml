@@ -1,8 +1,14 @@
-name: Nightly PCB Panel
+name: PCB Panel
 
 on:
   push:
+    tags:
+      - 'v*'
   workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version tag (e.g. v1.2.0)'
+        required: true
 
 permissions:
   contents: write
@@ -10,6 +16,8 @@ permissions:
 jobs:
   panelize:
     runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ inputs.version || github.ref_name }}
 
     steps:
       - uses: actions/checkout@v4
@@ -56,15 +64,16 @@ jobs:
       - name: Package release files
         run: zip -r panel-release.zip panel/
 
-      - name: Publish nightly release
-        uses: softprops/action-gh-release@v1
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
         with:
-          tag_name: nightly-${{ github.ref_name }}
-          name: Nightly ${{ github.ref_name }}
-          prerelease: true
+          tag_name: ${{ env.VERSION }}
+          target_commitish: ${{ github.sha }}
+          name: ${{ env.VERSION }}
+          prerelease: false
           draft: false
           body: |
-            ![Schematic](https://github.com/${{ github.repository }}/releases/download/nightly-${{ github.ref_name }}/schematic.png)
+            ![Schematic](https://github.com/${{ github.repository }}/releases/download/${{ env.VERSION }}/schematic.png)
           files: |
             panel-release.zip
             schematic.png

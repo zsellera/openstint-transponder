@@ -5,7 +5,7 @@ description: How to flash the ATtiny-based OpenStint RC lap timing transponder f
 
 # Flashing the firmware
 
-There is an automated job that compiles the firmware, check out [releases](https://github.com/zsellera/openstint-transponder/releases/tag/nightly-master). You'll need the `.hex` file. You can [compile yourself](https://github.com/zsellera/openstint-transponder/blob/master/avr-firmware/README.md), of course.
+There is an automated job that compiles the firmware, check out [releases](https://github.com/zsellera/openstint-transponder/releases/latest). You'll need the `.hex` file. You can [compile yourself](https://github.com/zsellera/openstint-transponder/blob/master/avr-firmware/README.md), of course.
 
 To flash the firmware, I use an [ATMEL-ICE](https://www.microchip.com/en-us/development-tool/atatmel-ice), sourceable from Mouser/DigiKey/etc. (~$100).
 

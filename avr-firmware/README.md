@@ -6,7 +6,7 @@ Not tested with 416, but I think it would work there as well. Not measured, but 
 
 ## Precompiled firmware
 
-An automated job compiles the firmware, check out [releases](https://github.com/zsellera/openstint-transponder/releases/tag/nightly-master).
+An automated job compiles the firmware, check out [releases](https://github.com/zsellera/openstint-transponder/releases/latest).
 
 ## Prerequisites
 
