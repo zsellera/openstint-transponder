@@ -1,4 +1,6 @@
 *.log
 *.raw
 *.net
+*.fft
+*.plt
 
